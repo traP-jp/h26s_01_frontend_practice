@@ -1,0 +1,77 @@
+openapi: 3.1.0
+info:
+  title: h26s_01 Frontend Practice API
+  version: 1.0.0
+paths:
+  /api/groups.json:
+    get:
+      summary: グループ一覧を取得する
+      operationId: getGroups
+      responses:
+        '200':
+          description: グループ一覧
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Group'
+  /api/users.json:
+    get:
+      summary: ユーザー一覧を取得する
+      operationId: getUsers
+      responses:
+        '200':
+          description: ユーザー一覧
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/User'
+components:
+  schemas:
+    Group:
+      type: object
+      required:
+        - id
+        - name
+        - description
+        - members
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        description:
+          type: string
+        members:
+          type: array
+          items:
+            $ref: '#/components/schemas/GroupMember'
+    GroupMember:
+      type: object
+      required:
+        - id
+        - role
+      properties:
+        id:
+          type: string
+        role:
+          type: string
+    User:
+      type: object
+      required:
+        - id
+        - name
+        - displayName
+        - iconFileId
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        displayName:
+          type: string
+        iconFileId:
+          type: string
