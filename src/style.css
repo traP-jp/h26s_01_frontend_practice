@@ -1,0 +1,31 @@
+:root {
+  --sans: 'Noto Sans JP', system-ui, sans-serif;
+
+  font: 16px/1.5 var(--sans);
+  color: #000;
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 500;
+  margin: 24px 0 16px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0;
+}
+
+#app {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}

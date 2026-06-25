@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "01919d25-3e1d-753d-82a7-2e6ba120857c",
+    "name": "otima",
+    "displayName": "otima",
+    "iconFileId": "0195f042-bcde-7412-9458-76ce8b4cb4d4",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-24T17:33:09.357741Z"
+  },
+  {
+    "id": "01960ef2-8286-7d2d-ae56-659c2ae9358a",
+    "name": "Mimi_year",
+    "displayName": "mimi_year",
+    "iconFileId": "019de8c5-cee7-7d1c-b15a-c069451d7cf7",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T01:28:36.914861Z"
+  },
+  {
+    "id": "01960ef5-3461-7d3b-af49-0c31c3492c11",
+    "name": "Reia",
+    "displayName": "Reia",
+    "iconFileId": "019ccd8e-d3a6-742a-9eb5-c0d38f2b558d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-21T12:14:43.301797Z"
+  },
+  {
+    "id": "01960ef8-aada-7d43-81b5-c4c1194f5016",
+    "name": "Pika",
+    "displayName": "ぴか⭐️",
+    "iconFileId": "019e8ba2-215b-7c8f-a468-c84d2e303098",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-08T12:44:18.191474Z"
+  },
+  {
+    "id": "01960efa-f1ed-7d54-bf3d-6d62fe8af5aa",
+    "name": "yasako",
+    "displayName": "やさこ",
+    "iconFileId": "0198e6be-1b29-7f53-9f66-552c79c47b47",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-11T12:53:21.785843Z"
+  },
+  {
+    "id": "01960f01-f7d6-7d7e-bb36-3c6db0ebf3b7",
+    "name": "tambo_tombo",
+    "displayName": "丹穂",
+    "iconFileId": "01967545-4b0a-7103-831a-009cef12b263",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-11T05:49:57.458821Z"
+  },
+  {
+    "id": "01960f0e-3717-7dd5-a5b0-e4b1505a6872",
+    "name": "Salmon_P",
+    "displayName": "Salmon_P",
+    "iconFileId": "01960f2c-dde3-7e5b-8360-78d5ddff7f49",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-04T01:37:29.555939Z"
+  },
+  {
+    "id": "01960f0e-52fc-7dd5-b328-825bd88920a3",
+    "name": "kaomojikun",
+    "displayName": "かお文字くん🍣🍊",
+    "iconFileId": "019dcb28-2afc-7c04-ba00-ff9c255923d5",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-03T21:06:41.114344Z"
+  },
+  {
+    "id": "01960f0e-67c8-7dd7-a291-bc822a18bc11",
+    "name": "arisu_0086a2",
+    "displayName": "arisu",
+    "iconFileId": "019669d8-fa47-7763-aa98-d0b1ff9492fc",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-04-27T06:52:21.456224Z"
+  },
+  {
+    "id": "01960f11-4994-7df0-a851-cbe3903ed05d",
+    "name": "howard127",
+    "displayName": "howard127🐬",
+    "iconFileId": "019e24d9-58f7-7ab0-af3f-813291689641",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-28T05:46:15.870715Z"
+  },
+  {
+    "id": "01960f17-09c1-7e17-b8b7-5eb11b337327",
+    "name": "moppu599",
+    "displayName": "もっぷ599",
+    "iconFileId": "019667d4-5f8b-71e0-96cc-2ca58eda369d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-01-19T00:34:07.309286Z"
+  },
+  {
+    "id": "01960f52-fc2d-7ed5-b95f-4740376ca818",
+    "name": "haruki_0920",
+    "displayName": "はるき",
+    "iconFileId": "01960f5d-e37f-7f05-a314-6afc2a3f4730",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-10T10:26:22.208988Z"
+  },
+  {
+    "id": "01960f5b-0ea0-7eff-8e4e-0971072365cd",
+    "name": "t-oka",
+    "displayName": "ァッィ ォヵュ",
+    "iconFileId": "019b6f7a-7027-76d9-b51e-02a02f63a90a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-07T07:25:12.222757Z"
+  },
+  {
+    "id": "01960f5c-7460-7f03-aa59-14e1b56a43e2",
+    "name": "Haru_18",
+    "displayName": "はる_佐原に1390",
+    "iconFileId": "019d4c14-962c-771f-9b80-43d2a2b5ae84",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-17T15:00:25.871109Z"
+  },
+  {
+    "id": "01960f5c-ce35-7f03-82b0-694074bb2e3b",
+    "name": "cheese",
+    "displayName": "cheese",
+    "iconFileId": "01960f5c-cda7-7f03-8d9e-3a65296ac96d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-05-07T07:05:21.247657Z"
+  },
+  {
+    "id": "01960f61-1b06-7f1b-8e12-831877454856",
+    "name": "Ida-ji",
+    "displayName": "Ida-ji",
+    "iconFileId": "019610c6-d12f-745a-9ecf-8b186ba7d3c6",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-12T04:14:35.645395Z"
+  },
+  {
+    "id": "01960f62-eb70-7f2e-b841-2da6657ef29d",
+    "name": "n3",
+    "displayName": "εИ",
+    "iconFileId": "019d658d-4e5c-7542-84e0-e18bf279e12b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-17T03:01:48.853768Z"
+  },
+  {
+    "id": "01960f70-28bc-7f8a-8c30-7557b3d62f5b",
+    "name": "suzume",
+    "displayName": "すずめ",
+    "iconFileId": "019dc050-1764-7f7a-b71c-a031d002b3a4",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T11:30:41.431361Z"
+  },
+  {
+    "id": "019618fb-76fd-7a23-be0a-7a5e3b2f4a8a",
+    "name": "hachimitsu",
+    "displayName": "hachimitsu",
+    "iconFileId": "019d0baf-a060-7789-86e3-a1c9bd389c39",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-03-20T14:39:12.571118Z"
+  },
+  {
+    "id": "0196190f-e285-7a3f-a272-455d60fc09a2",
+    "name": "Takenokomeshi",
+    "displayName": "筍飯",
+    "iconFileId": "019d4711-2ed1-7f99-8ee0-e729153f2590",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-12T04:46:00.147493Z"
+  },
+  {
+    "id": "0196193d-7579-7abd-8483-8bce4ef070b4",
+    "name": "renkon",
+    "displayName": "れんこん",
+    "iconFileId": "019b96dc-bd2b-7e79-87b4-a7cd7da2d34a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-24T11:15:56.121023Z"
+  },
+  {
+    "id": "01961950-5a89-7ae8-8532-48b2d017c5a7",
+    "name": "rurun",
+    "displayName": "rurun",
+    "iconFileId": "0196195f-0e50-7af0-b426-8da2300e885f",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-10-13T15:46:18.108959Z"
+  },
+  {
+    "id": "01961951-11eb-7ae8-94f0-c753f6aeea36",
+    "name": "uni_kakurenbo",
+    "displayName": "粘菌 🦠",
+    "iconFileId": "0196df44-4208-7458-a794-dd9105a03d3c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-14T02:28:12.788165Z"
+  },
+  {
+    "id": "01961951-776e-7ae8-b478-1c104d4e2249",
+    "name": "sabakunosaboten",
+    "displayName": "かくたすちゃん",
+    "iconFileId": "019dba3d-f09e-77c9-905b-22447acb349f",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-15T03:32:49.02001Z"
+  },
+  {
+    "id": "01961965-f828-7afe-9a5b-afbd991e0976",
+    "name": "ruraruto246",
+    "displayName": "あーる",
+    "iconFileId": "019db486-93be-72c8-bc71-7f33966d5175",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-22T09:30:11.936Z"
+  },
+  {
+    "id": "01961979-2a4d-7b69-ba88-fef2d990b168",
+    "name": "hiko9907",
+    "displayName": "hiko9907",
+    "iconFileId": "01961979-1a2d-7b69-8632-fb3e8c44552c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-07-16T03:53:28.066439Z"
+  },
+  {
+    "id": "019619c4-aab6-7bdc-9041-97c968d194f1",
+    "name": "AK_Mi",
+    "displayName": "AK_Mi（アケミ）",
+    "iconFileId": "0197e021-fb22-72bf-be81-59e75919ef6c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-06T17:08:24.573664Z"
+  },
+  {
+    "id": "019619d0-e53a-7be9-add3-5096a746a93d",
+    "name": "quarantineeeeeeeeee",
+    "displayName": "くあらんてぃん",
+    "iconFileId": "019e745d-3260-7953-ac97-3580471edf45",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-02T04:44:24.63449Z"
+  },
+  {
+    "id": "019623b2-9ccc-7ba8-b7c6-14664b78f093",
+    "name": "o_o",
+    "displayName": "はと",
+    "iconFileId": "01978c07-e8ab-7e26-81ed-adb76c3dd02e",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-17T13:40:30.866648Z"
+  },
+  {
+    "id": "019623bb-e38c-7bd0-b1e9-6803d1e10d73",
+    "name": "atlas2802",
+    "displayName": "atlas",
+    "iconFileId": "01965595-c135-7d02-9a61-78597c81ee28",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-01T06:10:16.059584Z"
+  },
+  {
+    "id": "019623ca-8fe1-7bf6-9738-df9869f760e6",
+    "name": "mutv625",
+    "displayName": "むつご",
+    "iconFileId": "019e439a-940f-7caf-bb7e-43b6b20d42f3",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T02:15:58.371666Z"
+  },
+  {
+    "id": "019623f6-b6f1-7ca7-b41d-a501e884f746",
+    "name": "genMira",
+    "displayName": "𝕄𝕚𝕣𝕒 aka みけ",
+    "iconFileId": "019bd04f-e8fe-79d4-a6f5-2faef14e50c5",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-20T00:42:14.632292Z"
+  },
+  {
+    "id": "01963ce3-43bc-7a5c-9b5c-1bf6550b7737",
+    "name": "msk",
+    "displayName": "msk",
+    "iconFileId": "01963d26-470a-7ae2-97b7-1c1e4022a8b2",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-04-27T08:21:41.54972Z"
+  },
+  {
+    "id": "01963cec-1442-7a6e-b459-33a24d85059a",
+    "name": "IT_2006",
+    "displayName": "_IT_",
+    "iconFileId": "01965ae1-b774-77b9-9454-e82636875255",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-02-16T03:43:48.097005Z"
+  },
+  {
+    "id": "01963d01-778d-7a91-877a-8861ae7594c2",
+    "name": "Lachite",
+    "displayName": "殺害予告済",
+    "iconFileId": "019db2bb-02b8-7f0f-a3dd-92761aa8a788",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-22T15:27:42.608651Z"
+  },
+  {
+    "id": "01963d56-8b46-7b2f-b6ef-ac7cb57e5a6b",
+    "name": "fuka",
+    "displayName": "不可",
+    "iconFileId": "019b7cdf-363b-7ca9-a400-fceaa2896ff5",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-12T14:38:43.533993Z"
+  },
+  {
+    "id": "01963d57-a676-7b32-952f-e8120db79e95",
+    "name": "2251799813685248",
+    "displayName": "18446744073709551615",
+    "iconFileId": "019dad6d-b3f1-7a7d-b9e2-63a00cb7e5d3",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T08:58:18.318488Z"
+  },
+  {
+    "id": "01963d61-8e5f-7b3d-bc10-f46219f2daaa",
+    "name": "soy4040",
+    "displayName": "よんよん",
+    "iconFileId": "01964498-03f9-7647-8edf-ab44a9bc3dd9",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-17T06:29:48.325589Z"
+  },
+  {
+    "id": "01963d8c-71bc-7b53-9d05-42c83541ac60",
+    "name": "kurosaki",
+    "displayName": "kurosaki",
+    "iconFileId": "01966b26-b001-7a30-af9c-20d0e862a16e",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-04-25T04:13:39.815757Z"
+  },
+  {
+    "id": "01963dab-d99c-7b74-a401-626d6554c43f",
+    "name": "y_33550336",
+    "displayName": "y_33550336",
+    "iconFileId": "01964274-120d-7116-9716-1e80b763a6f9",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-04-22T10:58:51.840265Z"
+  },
+  {
+    "id": "019647c6-9e70-7bf8-83b4-2d94294062ea",
+    "name": "fken_57",
+    "displayName": "Fken",
+    "iconFileId": "019d48c7-3e61-71b7-b916-23d3440b1d64",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T13:32:34.525727Z"
+  },
+  {
+    "id": "019647c9-3aa1-7bf9-8977-790fe6523850",
+    "name": "shigeaki91",
+    "displayName": "しげ",
+    "iconFileId": "019d14c9-b7eb-7f82-ba64-279c9e3d9dcd",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-01T05:40:54.488938Z"
+  },
+  {
+    "id": "01965771-8ee6-7126-9e96-b11abdbaa270",
+    "name": "Kuripon",
+    "displayName": "クリポン",
+    "iconFileId": "019c2c0c-1bc7-720e-b5d4-1ef850394ce7",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-02-05T04:25:17.151722Z"
+  },
+  {
+    "id": "01965773-8097-713d-b850-4a000ace85e4",
+    "name": "shino",
+    "displayName": "shino",
+    "iconFileId": "01965c30-4a7c-7a68-b25b-4ab9e7edce87",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-06-15T09:10:05.937819Z"
+  },
+  {
+    "id": "019661a0-a448-7364-98fc-3c44f46ec7cb",
+    "name": "Radon86",
+    "displayName": "野生のやどん",
+    "iconFileId": "019dbae9-4ecf-782a-89c7-e14a2bebd89f",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-22T11:38:50.439433Z"
+  },
+  {
+    "id": "01966710-cac7-70d7-afb2-0fdbcb6914ab",
+    "name": "sorane_yaduki",
+    "displayName": "夜月そらね",
+    "iconFileId": "0196681c-55f2-7277-8afc-3bdc27bf3e36",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-05-04T14:26:51.566971Z"
+  },
+  {
+    "id": "01978119-f861-77d7-914d-bf90d21355e6",
+    "name": "itrn0216",
+    "displayName": "いとれん",
+    "iconFileId": "01978119-f7f6-77d7-97ba-2af7432e937a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-14T06:45:44.133892Z"
+  },
+  {
+    "id": "019a8af6-b9fb-7b59-bbb5-281a864b8df8",
+    "name": "kazuS",
+    "displayName": "カズ",
+    "iconFileId": "019a8af6-b979-7b59-b26a-d565905f3f3f",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-11T03:38:13.278568Z"
+  },
+  {
+    "id": "019d66a7-275c-78d7-a16e-dd777f6fda7c",
+    "name": "aorinngo",
+    "displayName": "青りんご",
+    "iconFileId": "019d66b0-061a-794c-b4fe-68c32553497f",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-29T07:36:36.094857Z"
+  },
+  {
+    "id": "019d66aa-9973-78ff-ab81-418b61d5c596",
+    "name": "MaTi",
+    "displayName": "MaTi",
+    "iconFileId": "019d66cd-7f01-79c4-89a6-62e7bd186fae",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-13T07:56:06.98477Z"
+  },
+  {
+    "id": "019d66ab-73c9-790a-8c6e-3e52aa9a6a14",
+    "name": "torion_ooo",
+    "displayName": "とりおん",
+    "iconFileId": "019d773b-63c5-7df7-8967-fda6f81bd86d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T12:12:43.215876Z"
+  },
+  {
+    "id": "019d66ad-be61-7935-a47a-66fcfab23a1b",
+    "name": "origamimus",
+    "displayName": "origamimus",
+    "iconFileId": "019daf2c-795b-7ca5-bedd-ede464752417",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-21T08:33:40.827208Z"
+  },
+  {
+    "id": "019d66b7-acc7-798b-9195-2b02d19ce95b",
+    "name": "setoka",
+    "displayName": "Seto_ka",
+    "iconFileId": "019db29e-4205-7eeb-86db-6571ceedb519",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-22T00:36:49.422147Z"
+  },
+  {
+    "id": "019d66c6-667e-79b3-9db7-e32c9e3c4fb7",
+    "name": "Tiri_men",
+    "displayName": "ちりめん",
+    "iconFileId": "019d6d04-62c9-7b37-ab23-2ae72f7c648a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-08T12:15:24.00716Z"
+  },
+  {
+    "id": "019d66da-300c-7a19-af9e-4aae52c683e0",
+    "name": "Capppitalism",
+    "displayName": "きゃぴたる",
+    "iconFileId": "019eb087-5b67-744f-a339-d01fb708f319",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-10T07:55:21.527811Z"
+  },
+  {
+    "id": "019d66f5-ef86-7a58-bd25-feedbd038472",
+    "name": "Limestone",
+    "displayName": "Limestone",
+    "iconFileId": "019daf21-0f44-7c9e-9aa8-fab1a6345bc2",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-04T00:07:11.095298Z"
+  },
+  {
+    "id": "019d66f8-b70c-7a62-b057-043f9ebca0cf",
+    "name": "ELNG",
+    "displayName": "ELNG",
+    "iconFileId": "019d66f8-b68b-7a62-bd52-a0e614b70760",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-08T11:44:43.753979Z"
+  },
+  {
+    "id": "019d66fa-cb9a-7a6c-ab4a-2c57ee734f44",
+    "name": "nagotch",
+    "displayName": "なごち",
+    "iconFileId": "019eca3b-5e1d-74d7-ae9d-a9e8ee4a1781",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-23T00:13:33.821018Z"
+  },
+  {
+    "id": "019d66fc-805e-7a7a-a625-90299d710340",
+    "name": "Amuzak",
+    "displayName": "Amuzak",
+    "iconFileId": "019d6708-8813-7b05-8dc6-83a8c39d2592",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-07T02:47:06.426727Z"
+  },
+  {
+    "id": "019d66fc-9b11-7a7c-8ee8-14618baf52c3",
+    "name": "syoyu24",
+    "displayName": "しょーゆ",
+    "iconFileId": "019daf84-8691-7cd6-a278-3b235a70dccd",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-15T02:00:16.488518Z"
+  },
+  {
+    "id": "019d66ff-2b7d-7aa0-8b9c-25a5def34fbc",
+    "name": "HokubuRailway",
+    "displayName": "Hokubu Railway",
+    "iconFileId": "019d6706-e7dc-7af8-807d-bee1e725b48d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-24T05:42:35.081745Z"
+  },
+  {
+    "id": "019d6700-83c3-7aa9-ab17-aa77a5b2bcc4",
+    "name": "neko_reset1024",
+    "displayName": "neko_reset1024",
+    "iconFileId": "019d6796-9236-7d2b-9e36-563e631ee3c3",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-07T10:56:54.515948Z"
+  },
+  {
+    "id": "019d6704-a1c5-7ad8-aa59-75dad77e8ef1",
+    "name": "Falcon",
+    "displayName": "Falcon",
+    "iconFileId": "019d67fb-a9bc-7de5-a424-2042abbfc546",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-16T09:29:43.810096Z"
+  },
+  {
+    "id": "019d6707-83ba-7af8-b988-1cdc8e683e73",
+    "name": "blueberry1001",
+    "displayName": "blueberry1001",
+    "iconFileId": "019d670f-2334-7b4a-ac28-0b9970d67d2b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-06T12:13:47.881736Z"
+  },
+  {
+    "id": "019d670a-57a6-7b13-99fe-49daf779d73a",
+    "name": "Yamiya_838",
+    "displayName": "やみや",
+    "iconFileId": "019d6745-a1db-7c7b-82ec-d0fc14300d02",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-23T05:41:33.551353Z"
+  },
+  {
+    "id": "019d670b-dade-7b28-8081-e51db35d6cf7",
+    "name": "Ayuto1123",
+    "displayName": "Ayuto",
+    "iconFileId": "019d673a-3f5a-7c69-93f4-d895924a1eb0",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-21T12:46:10.199762Z"
+  },
+  {
+    "id": "019d6714-b9d7-7b7f-9058-b35ef69c67dd",
+    "name": "madai3",
+    "displayName": "madai3",
+    "iconFileId": "019d8089-54d4-76fc-906e-28e762eab253",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-12T07:12:57.127165Z"
+  },
+  {
+    "id": "019d6726-963f-7be0-a525-f833b0b17334",
+    "name": "ktppp",
+    "displayName": "ktppp",
+    "iconFileId": "019dc941-d46a-7a4e-ad88-cf070c5dd013",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-26T10:07:07.97461Z"
+  },
+  {
+    "id": "019d672e-273e-7c12-9dc4-be0632de5d1e",
+    "name": "phi_isct",
+    "displayName": "φ --phi--",
+    "iconFileId": "019d6aae-e5f2-71ec-9361-cb3d2f713e2c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-23T01:06:00.541227Z"
+  },
+  {
+    "id": "019d675a-61ea-7c93-8866-79666f142990",
+    "name": "nopo",
+    "displayName": "nopo",
+    "iconFileId": "019d731f-4417-7865-9edd-c4a674b2ece1",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-11T13:56:44.780241Z"
+  },
+  {
+    "id": "019d6b64-41c6-745f-b059-3143c414591a",
+    "name": "SucRare",
+    "displayName": "あれくさ",
+    "iconFileId": "019d6b85-9799-75ec-b7cc-ea36f914b74d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-05T01:56:57.095447Z"
+  },
+  {
+    "id": "019d6b64-dfab-746a-8514-37288c66661c",
+    "name": "K_K",
+    "displayName": "K_K",
+    "iconFileId": "019d6b98-fce7-766c-95cf-576d63c37aa1",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-11T13:36:46.895415Z"
+  },
+  {
+    "id": "019d6b68-f001-749f-a682-145c3d75a473",
+    "name": "ita",
+    "displayName": "ita",
+    "iconFileId": "019d8041-f9bd-7591-adc3-09b570ab8a13",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-13T10:00:48.383768Z"
+  },
+  {
+    "id": "019d6b6c-58c7-74f6-9a65-587484e6c531",
+    "name": "onkyonin",
+    "displayName": "onkyonin",
+    "iconFileId": "019d6b72-779d-756d-89bf-0fc37e5effc3",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-08T06:22:12.744539Z"
+  },
+  {
+    "id": "019d6b6c-ad8d-74fd-a980-bd2ada8fdae8",
+    "name": "taranome",
+    "displayName": "taranome",
+    "iconFileId": "019dba07-4b32-77a7-aaaa-2f27b52f180f",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T02:53:11.152224Z"
+  },
+  {
+    "id": "019d6b6e-d241-7529-8d8b-2c27481f02fb",
+    "name": "rabi",
+    "displayName": "rabi",
+    "iconFileId": "019daf28-5ca2-7ca1-a382-cf534f12a64a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T04:28:31.332713Z"
+  },
+  {
+    "id": "019d6b6f-9a83-7531-85bc-264f70a3f427",
+    "name": "rin_DB",
+    "displayName": "rin_DB",
+    "iconFileId": "019d6b85-2ef5-75e3-9347-2028d168df73",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-08T05:16:23.775626Z"
+  },
+  {
+    "id": "019d6b73-9177-7571-92b3-0f14d6f464b7",
+    "name": "zakuma",
+    "displayName": "zakuma",
+    "iconFileId": "019dbf4f-ff76-7d6c-bfea-7cbb709f442c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-24T11:46:24.452134Z"
+  },
+  {
+    "id": "019d6b74-27ff-7575-9c36-4ba9da532be4",
+    "name": "async0x4c",
+    "displayName": "async0x4c",
+    "iconFileId": "019d7b73-ee8b-7095-9662-10c8ed03c866",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-11T07:32:07.854002Z"
+  },
+  {
+    "id": "019d6b82-3f67-75c1-90f8-92e61307d97f",
+    "name": "kwsm__01",
+    "displayName": "こわ",
+    "iconFileId": "019db4c7-beab-7347-ad53-6e8904e77409",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-13T09:39:31.179174Z"
+  },
+  {
+    "id": "019d6b82-83ea-75c6-ae46-a28211807632",
+    "name": "Ag",
+    "displayName": "Ag",
+    "iconFileId": "019dbf97-0740-7df8-821a-fe2f86e502d2",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-24T13:04:45.463028Z"
+  },
+  {
+    "id": "019d6bd1-6dc3-777e-993b-98d3435943f2",
+    "name": "tani",
+    "displayName": "tani",
+    "iconFileId": "019dc0fa-4bea-7f99-aeed-fba3ed3a0dbe",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-24T19:32:15.379556Z"
+  },
+  {
+    "id": "019d6bd2-e6e2-77a5-97cb-4b662cd8d479",
+    "name": "nocchi_ioio",
+    "displayName": "のっち",
+    "iconFileId": "019dbf39-6836-7d60-97ae-4205acafb919",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-06T14:44:18.402556Z"
+  },
+  {
+    "id": "019d6be4-05b9-7884-b2f7-9badf8a31a77",
+    "name": "Sarco_philus",
+    "displayName": "さばまる",
+    "iconFileId": "019ef04a-00e4-7758-9e84-a9a2b5862cef",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-22T17:04:02.464071Z"
+  },
+  {
+    "id": "019d6bf1-f60a-7893-95ad-de1b3a7e866e",
+    "name": "Oe",
+    "displayName": "Oe",
+    "iconFileId": "019dafd6-8aa4-7d32-bb8f-f4cc137e82ad",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-21T11:39:26.360388Z"
+  },
+  {
+    "id": "019d6c0f-1316-78cd-9890-ac3e6f09b630",
+    "name": "cuptea",
+    "displayName": "cuptea",
+    "iconFileId": "019d6c1c-328e-78fa-a7cf-632fd7e63b9d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-24T08:34:10.435123Z"
+  },
+  {
+    "id": "019d761e-daf6-7b15-b045-c0c81959b557",
+    "name": "kurao",
+    "displayName": "kurao",
+    "iconFileId": "019d7627-6011-7b31-b868-fd14fa640a96",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-01T00:48:59.678686Z"
+  },
+  {
+    "id": "019d7625-2c6b-7b28-b666-146bae3b66ad",
+    "name": "Zabuton",
+    "displayName": "おざぶとん",
+    "iconFileId": "019db564-ca04-7422-b418-4abb3794a34e",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-24T08:25:30.463375Z"
+  },
+  {
+    "id": "019d762c-a5c3-7b37-8a92-8479efba3583",
+    "name": "watapro26B",
+    "displayName": "watapro26B",
+    "iconFileId": "019db997-6f2a-7718-aca3-8555ee77821a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-07T21:03:45.490454Z"
+  },
+  {
+    "id": "019d762d-0db2-7b39-8e51-49e7bf895186",
+    "name": "ipo",
+    "displayName": "ipo",
+    "iconFileId": "019d762d-0d2c-7b39-b4e3-fb55bdd8b1b9",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-10T07:27:11.983673Z"
+  },
+  {
+    "id": "019d7635-5b30-7b5b-ad88-fdf805189b93",
+    "name": "waxx",
+    "displayName": "waxx",
+    "iconFileId": "019dc026-5a06-7f49-b2cf-b6fc0075ef9d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-16T07:56:10.038028Z"
+  },
+  {
+    "id": "019d766b-6d35-7bb8-b09b-74387eec62bb",
+    "name": "i_am_13phobic",
+    "displayName": "😱",
+    "iconFileId": "019d766b-6c95-7bb8-9997-370609893213",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-18T08:23:46.282473Z"
+  },
+  {
+    "id": "019d7674-03de-7bdf-b27d-b4ec00316194",
+    "name": "BACH",
+    "displayName": "BACH",
+    "iconFileId": "019e7311-0e45-7676-b4d2-0cf76f2bd778",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-17T08:44:57.494896Z"
+  },
+  {
+    "id": "019d858f-ce6e-7f70-b131-65abd4f95464",
+    "name": "koriga",
+    "displayName": "koriga",
+    "iconFileId": "019dafee-e7d3-7d44-bcb3-23962b38b08b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-21T12:06:03.12146Z"
+  },
+  {
+    "id": "019d8592-3d25-7f74-8d9c-65b6da552f01",
+    "name": "PedroZIN",
+    "displayName": "PedroZIN",
+    "iconFileId": "019e07c2-64d0-714c-a56c-1e028a636e20",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-01T07:14:02.067167Z"
+  },
+  {
+    "id": "019d859f-4478-7fa0-9c7d-268e8b988a2f",
+    "name": "odango",
+    "displayName": "おだんご",
+    "iconFileId": "019d85bb-7c83-7fe2-ae3d-3d0b2579ea21",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-07T14:32:46.737843Z"
+  },
+  {
+    "id": "019d85ec-5b0e-7043-81ac-db07953ed429",
+    "name": "AmatsukaIruka",
+    "displayName": "あまつかいるか",
+    "iconFileId": "019db021-3fcc-7d88-a7f3-4dd4a5a3ae9b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-21T13:01:38.959397Z"
+  },
+  {
+    "id": "019d8602-ac40-70a0-8e57-d2fd2aa2a86a",
+    "name": "akabeko",
+    "displayName": "akabeko",
+    "iconFileId": "019d860a-0782-70f1-b39a-a1cc6a48e409",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-13T08:59:12.754334Z"
+  },
+  {
+    "id": "019d8f6f-74e2-71bd-9661-7b5640f637f4",
+    "name": "Hechima546",
+    "displayName": "Hechima546",
+    "iconFileId": "019dbf4a-54f6-7d66-a93b-db07deea71cd",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-14T14:52:04.821816Z"
+  },
+  {
+    "id": "019d8f71-2642-71cc-b876-50011128cb28",
+    "name": "koriyama",
+    "displayName": "koriyama",
+    "iconFileId": "019d8f71-25ea-71cc-84ac-e967cfbf2482",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-15T04:57:22.997024Z"
+  },
+  {
+    "id": "019d8f72-7f9c-71e0-967e-14d457f9eec5",
+    "name": "son",
+    "displayName": "そん",
+    "iconFileId": "019d91b7-1dbe-7840-9ed4-cd6c4ae77995",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-14T08:42:06.776008Z"
+  },
+  {
+    "id": "019d8f76-0c71-71fe-b500-0a719ab70ccc",
+    "name": "Arina",
+    "displayName": "Arina",
+    "iconFileId": "019daf9f-1777-7d0d-9b83-91eeb66818b5",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-03T10:46:07.295266Z"
+  },
+  {
+    "id": "019d8f78-3b3c-7224-83f3-04f0a4971999",
+    "name": "azukimaru",
+    "displayName": "azukimaru",
+    "iconFileId": "019d9670-5669-70db-bd65-fd718f113881",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-16T13:25:42.242197Z"
+  },
+  {
+    "id": "019d8f8b-a3c4-72a3-8ea2-d67bece71020",
+    "name": "raitex",
+    "displayName": "raitex",
+    "iconFileId": "019d8f8b-8432-72a3-a632-de0e253117b8",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-15T05:09:46.56765Z"
+  },
+  {
+    "id": "019d8fa1-76aa-73a5-9e50-8f7eaeb3b74c",
+    "name": "mokumo",
+    "displayName": "もくも",
+    "iconFileId": "019d8fc0-c387-740a-8761-f5bb3c832f4b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-15T06:07:48.230941Z"
+  },
+  {
+    "id": "019d8faf-80e4-73d1-b284-ee45bfad4521",
+    "name": "Hikobae",
+    "displayName": "ひこばえ",
+    "iconFileId": "019d9ea6-9909-7b27-b8a3-f396069cb3fb",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-09T07:14:38.527604Z"
+  },
+  {
+    "id": "019d8fdf-c1e1-744f-9d01-276c33340395",
+    "name": "imori",
+    "displayName": "imori",
+    "iconFileId": "019d9006-62f6-7500-a25d-b01717e2c74c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-15T07:23:51.030164Z"
+  },
+  {
+    "id": "019d9a5b-0b0d-7582-a678-65bd4a12e890",
+    "name": "chuuhi",
+    "displayName": "チュウヒ",
+    "iconFileId": "019db9f7-9d6f-7799-86a6-cd1d90e8e348",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-27T06:16:18.368338Z"
+  },
+  {
+    "id": "019d9a5d-9862-7588-8af3-11a6d69ff89e",
+    "name": "nashu",
+    "displayName": "nashu",
+    "iconFileId": "019ee9a7-2308-7736-8a2a-6f1fd6c0918c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T10:08:25.531874Z"
+  },
+  {
+    "id": "019d9a76-41b3-75f7-8bb4-d35b503cfc61",
+    "name": "shika_h",
+    "displayName": "shika_h",
+    "iconFileId": "019dbcc1-899b-788d-99cd-3a04c13ba1d7",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-24T09:56:09.03284Z"
+  },
+  {
+    "id": "019d9a81-f182-7605-a4d9-594d02eea454",
+    "name": "maumau0074",
+    "displayName": "まう",
+    "iconFileId": "019da5f2-deeb-720d-a395-45c3051eb463",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-30T12:23:00.127833Z"
+  },
+  {
+    "id": "019d9a82-419c-7609-b85e-c9f49f45c038",
+    "name": "KURIkun",
+    "displayName": "KURIkun",
+    "iconFileId": "019ee911-e2ea-76c3-a4c9-0543306783da",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T07:25:24.212117Z"
+  },
+  {
+    "id": "019d9a92-bb02-76ae-8182-5eeeb342a271",
+    "name": "urushin",
+    "displayName": "sora",
+    "iconFileId": "019d9de4-35d7-7a97-bc70-156a227fd78b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-18T00:01:12.334624Z"
+  },
+  {
+    "id": "019d9aa9-32ca-773f-bece-cb5b3a0870c8",
+    "name": "noko_35",
+    "displayName": "noko_35",
+    "iconFileId": "019dc99f-75c7-7aed-a24d-647dba36fb49",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-26T11:49:24.154139Z"
+  },
+  {
+    "id": "019d9aa9-3406-773f-b0dc-76d8a49f2b80",
+    "name": "rerere_8128",
+    "displayName": "Re(ghuS)",
+    "iconFileId": "019dab50-6d2d-78db-874c-3f00075482a1",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-05T15:06:30.129917Z"
+  },
+  {
+    "id": "019da998-f08c-7571-8cea-3eca87ef5577",
+    "name": "sevenn",
+    "displayName": "sevenn",
+    "iconFileId": "019dc83a-c423-7933-8a3f-5285dd13e4e7",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-13T08:16:07.434635Z"
+  },
+  {
+    "id": "019da99c-12a8-757c-8e2a-c506e0749aeb",
+    "name": "mottimoti",
+    "displayName": "もちもち",
+    "iconFileId": "019daaf2-81dc-782b-a3ae-fae37198151a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-01T15:55:46.160353Z"
+  },
+  {
+    "id": "019da9f8-cbc9-762e-8d5a-f4d0e2038113",
+    "name": "remi",
+    "displayName": "remi",
+    "iconFileId": "019da9f8-cb7d-762e-a69d-d9160c3efd4a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-20T08:19:07.852418Z"
+  },
+  {
+    "id": "019da9fb-79c7-763b-a6c9-120f4fd5fa30",
+    "name": "yadorigi",
+    "displayName": "yadorigi",
+    "iconFileId": "019db866-0747-75b0-87a5-6af2f2472578",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-23T03:33:07.665873Z"
+  },
+  {
+    "id": "019daa01-a0a0-764b-8cac-1fc6f4dee05a",
+    "name": "ryuryu",
+    "displayName": "ryuryu",
+    "iconFileId": "019dc35d-d028-70a6-8b50-db9b61742156",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-29T05:26:22.162546Z"
+  },
+  {
+    "id": "019daa2b-0755-7693-9481-caec3633c2f0",
+    "name": "t_moki",
+    "displayName": "T_moki ",
+    "iconFileId": "019dbe72-c0d2-7c10-8454-e527cdd4ca33",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-16T08:26:56.066798Z"
+  },
+  {
+    "id": "019daa57-898d-76cc-a557-d8bb75db8bfe",
+    "name": "Yutty",
+    "displayName": "Yutty",
+    "iconFileId": "019dafd8-cc5c-7d32-b2cd-1d2ae906963c",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T08:57:13.468324Z"
+  },
+  {
+    "id": "019db399-822a-7071-ad81-055b99b3ac87",
+    "name": "MSH",
+    "displayName": "まし",
+    "iconFileId": "019dc1c4-506a-7fb6-b2fb-29225d3fed14",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-17T23:02:25.056161Z"
+  },
+  {
+    "id": "019db39d-830e-7091-a891-996f61f84817",
+    "name": "makaron0807",
+    "displayName": "makaron0807",
+    "iconFileId": "019dba9b-b158-77f4-a71c-b1702244c159",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-26T04:08:13.769369Z"
+  },
+  {
+    "id": "019db3aa-19b6-70be-816e-0cb2b524b0cf",
+    "name": "nature36",
+    "displayName": "大自然",
+    "iconFileId": "019db4c0-d523-7345-8290-af64274333cd",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-22T10:33:49.738753Z"
+  },
+  {
+    "id": "019db3b3-7892-70da-8799-296421a47c5a",
+    "name": "yaya_77",
+    "displayName": "yaya_77",
+    "iconFileId": "019db3b3-68d8-70da-9afe-213f612b20d1",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-12T16:18:55.019638Z"
+  },
+  {
+    "id": "019dbe34-6781-7b12-a755-b9cddf918dcb",
+    "name": "zenyosha",
+    "displayName": "全擁者",
+    "iconFileId": "019dbe42-aca3-7b83-ad6f-8dc3462723e8",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-30T23:39:32.613384Z"
+  },
+  {
+    "id": "019dbe8b-69a0-7c3a-ab2b-48eb12a6cda7",
+    "name": "K_n",
+    "displayName": "K_n",
+    "iconFileId": "019e4a42-00c3-78eb-a2e5-dba56779cea3",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-14T01:37:00.76109Z"
+  },
+  {
+    "id": "02c1ca43-a5cb-4561-8f2f-170777a283a4",
+    "name": "suyaner",
+    "displayName": "すやなー",
+    "iconFileId": "019cd33b-f172-7ad8-aaa1-1b8b3da87ae0",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-31T14:05:56.629158Z"
+  },
+  {
+    "id": "03781cae-f780-4c94-8832-d6cc22c5463c",
+    "name": "Luke256",
+    "displayName": "Luke256",
+    "iconFileId": "019d471d-3d63-7fa1-8fa2-f2664c3d5068",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-01T03:36:31.920033Z"
+  },
+  {
+    "id": "08029732-4fc9-43ef-b533-a7154bdde9bb",
+    "name": "hijoushiki",
+    "displayName": "hijoushiki",
+    "iconFileId": "019ea076-ef8f-7645-b163-c244b595948b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-22T14:15:12.728013Z"
+  },
+  {
+    "id": "0c3f9a13-4ab1-47d5-911c-83ab9b6586f7",
+    "name": "zoi_dayo",
+    "displayName": "ZOI",
+    "iconFileId": "019d470b-72dc-7f98-84d7-f2d34a972db5",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-30T09:03:48.712442Z"
+  },
+  {
+    "id": "0d20c526-8764-48c8-bea0-496ffa1a3777",
+    "name": "w4ma",
+    "displayName": "わま",
+    "iconFileId": "0195ee07-e02c-7073-9a74-8b7eed6a80aa",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-02T10:04:36.570324Z"
+  },
+  {
+    "id": "22241106-eaf2-40d6-ad78-026a97b2a499",
+    "name": "MP",
+    "displayName": "MilitaryPolice",
+    "iconFileId": "019d472a-41ad-7fb3-ae00-39a4c0c53b6e",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-23T04:32:50.32631Z"
+  },
+  {
+    "id": "2b7262a6-ebc8-4d01-a8bf-b18ee30e0906",
+    "name": "Hatch",
+    "displayName": "はっち",
+    "iconFileId": "01971ae6-833e-75c7-9ede-a1e9bc72ca80",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-18T07:55:20.663077Z"
+  },
+  {
+    "id": "2e0c6679-166f-455a-b8b0-35cdfd257256",
+    "name": "ramdos",
+    "displayName": "ramdos",
+    "iconFileId": "019d48bc-b6c7-71b0-a350-90c50f80d803",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-14T12:03:56.045692Z"
+  },
+  {
+    "id": "3b5410e0-6ae8-44c0-bdf7-d8fa0d4745bd",
+    "name": "slime",
+    "displayName": "すらいむ'",
+    "iconFileId": "0195ef92-351a-7274-ab1b-491214d04cf6",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-07T16:32:02.393217Z"
+  },
+  {
+    "id": "3d66c67d-2fe6-4e31-8075-b3efd1115e3a",
+    "name": "samidare",
+    "displayName": "さみだれ",
+    "iconFileId": "0197b564-4899-7d9a-9b1f-84f63c11d0c9",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-21T03:38:44.263345Z"
+  },
+  {
+    "id": "51a07c0d-8f5b-47d1-9d57-9f1e8eb6ec0f",
+    "name": "yn",
+    "displayName": "yn",
+    "iconFileId": "0195564e-62a2-7f46-a72d-7bfb388085f9",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-06-11T14:09:54.591193Z"
+  },
+  {
+    "id": "5fcbfabc-0af8-4cbd-971a-ad0d07293856",
+    "name": "gurukun41",
+    "displayName": "ぐるくん",
+    "iconFileId": "019a3ae0-8227-7de9-93fe-763067ecd5d3",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-14T22:07:40.610164Z"
+  },
+  {
+    "id": "7265b13d-9e06-42f6-98e3-41ea742f8fb2",
+    "name": "ikura-hamu",
+    "displayName": "貝沼 遥生",
+    "iconFileId": "ef046669-80c4-4bff-b90c-1be028ff1270",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-03-05T14:14:53.00829Z"
+  },
+  {
+    "id": "97d954a2-695b-466d-9d94-cf4ad88dd262",
+    "name": "Alt--er",
+    "displayName": "Alt--er(Altaremie)",
+    "iconFileId": "019d4766-ea23-7055-ae64-bd846fdd359d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-02T10:14:59.194796Z"
+  },
+  {
+    "id": "a03bfd03-79be-4db5-b484-b408fd2e3101",
+    "name": "Eraxyso",
+    "displayName": "Eraxyso（AI nativeクリスマスver.）",
+    "iconFileId": "019b0dd7-67f1-712f-9a57-d764a05d51da",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-23T08:07:20.995602Z"
+  },
+  {
+    "id": "a39e4fd8-0e60-45bb-867f-35a7bdd44e11",
+    "name": "masu_kou",
+    "displayName": "क॑ ꛩ ᤕ 🐈‍⬛",
+    "iconFileId": "019d547b-d1ea-737d-9781-7078bd2df170",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-03T18:23:36.513835Z"
+  },
+  {
+    "id": "a77f54f2-a7dc-4dab-ad6d-5c5df7e9ecfa",
+    "name": "kitsne",
+    "displayName": "きつね",
+    "iconFileId": "019d4709-944b-7f98-bc09-29ceeb7dd60a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-01T03:15:07.641372Z"
+  },
+  {
+    "id": "ab6bee5e-efda-4f3d-b49c-cf493ae1ac7c",
+    "name": "U-N-ABC",
+    "displayName": "U.N.ABC",
+    "iconFileId": "fadad34e-b66b-4e73-a4a0-e1a784318a84",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-10T09:06:05.633451Z"
+  },
+  {
+    "id": "aec3b280-e003-4462-b396-718a691076ff",
+    "name": "madara16877",
+    "displayName": "madara",
+    "iconFileId": "019df32d-b78e-77a5-83c5-161fe7a0245b",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-04T13:29:13.037116Z"
+  },
+  {
+    "id": "ba994be3-eac0-48a2-9632-b7af1a09b879",
+    "name": "inutamago_dogegg",
+    "displayName": "どぐえぐ(日塔)",
+    "iconFileId": "019de22a-6b8a-755c-9b83-b2d0ec9a664d",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-01T06:12:15.891818Z"
+  },
+  {
+    "id": "be77174f-13c5-4464-8b15-7f45b96d5b18",
+    "name": "cp20",
+    "displayName": "しーぴー🍀",
+    "iconFileId": "019798ad-61ef-7f20-a2e2-b8ab3e91d73a",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2025-09-03T13:32:17.646473Z"
+  },
+  {
+    "id": "c0e8019c-c338-418f-849a-5f33e93237d7",
+    "name": "TwoSquirrels",
+    "displayName": "🐿️りすりす（里水理姿）🐿️",
+    "iconFileId": "0195f1d3-226a-79bd-b073-90bcd662fb11",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-05-13T06:24:52.578876Z"
+  },
+  {
+    "id": "c121292f-0ff0-49c8-85aa-e53c7e1ba791",
+    "name": "ringo746",
+    "displayName": "ringo746",
+    "iconFileId": "b3e916db-5d6c-46e6-a1ce-6b8f0108fdb7",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2024-04-13T06:22:03.303344Z"
+  },
+  {
+    "id": "c36657ed-10ac-4b64-9c55-691f4647aaf6",
+    "name": "mumumu",
+    "displayName": "mumumu",
+    "iconFileId": "576e043a-efb3-4221-a104-b0e4d3fbf852",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-01-15T15:29:50.864843Z"
+  },
+  {
+    "id": "d495b03c-ec5e-4b24-a110-f931b91dabbc",
+    "name": "orioritu",
+    "displayName": "いついつ",
+    "iconFileId": "019dbf49-b8ec-7d66-a5f0-92c8a43e2549",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-04-24T11:39:33.117731Z"
+  },
+  {
+    "id": "e4a28dae-e975-4e7a-a190-472e2966d348",
+    "name": "dogwood_flo",
+    "displayName": " ",
+    "iconFileId": "019ef929-a36e-73dd-aea5-d03bfe22dbab",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-24T10:25:16.248698Z"
+  },
+  {
+    "id": "ee7d1608-6ace-46f5-835d-6a894d693af9",
+    "name": "tidus",
+    "displayName": "てぃだ🥝",
+    "iconFileId": "f3469554-17b7-4b92-a5a0-51cdf42afa94",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-22T06:43:35.902545Z"
+  },
+  {
+    "id": "fa62c4f8-173a-42a8-a878-7c700b01041a",
+    "name": "akimo",
+    "displayName": "あきも💰️",
+    "iconFileId": "0195fbf7-a48d-7867-a109-99b9e67905b5",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-04T07:14:39.286606Z"
+  },
+  {
+    "id": "fd765c18-8e45-4b7d-b12d-c9e20daeb1cc",
+    "name": "METCH722",
+    "displayName": "METCH722",
+    "iconFileId": "019d49d9-6252-7541-8e68-9950ce5f4048",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-06-09T14:35:35.798585Z"
+  },
+  {
+    "id": "ffe8a07e-386a-468f-8a43-448f69cb3e33",
+    "name": "eoa_te",
+    "displayName": "えおあて",
+    "iconFileId": "0193aa5a-636e-7103-9004-604f920052eb",
+    "bot": false,
+    "state": 1,
+    "updatedAt": "2026-01-08T13:48:50.113725Z"
+  }
+]
