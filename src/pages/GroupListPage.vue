@@ -9,7 +9,7 @@ const { groups } = useGroups();
   <div class="page">
     <h1>グループ一覧</h1>
     <div class="group-list">
-      <!-- TODO: v-for で groups を繰り返し、GroupCard の group prop に渡す -->
+      <GroupCard v-for="group in groups" :key="group.id" :group="group" /> 
     </div>
   </div>
 </template>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { User } from '../api/client';
 
-// TODO: defineProps を使って user を受け取る
+const { user } = defineProps<{ user: User }>();
 </script>
 
 <template>

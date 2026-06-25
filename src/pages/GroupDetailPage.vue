@@ -26,7 +26,7 @@ const members = computed(() =>
     <h1>{{ group?.name }}</h1>
     <RouterLink to="/" class="back-link">← グループ一覧へ</RouterLink>
     <div class="user-list">
-      <!-- TODO: v-for で members を繰り返し、UserCard の user prop に渡す -->
+      <UserCard v-for="member in members" :key="member.id" :user="member" />
     </div>
   </div>
 </template>

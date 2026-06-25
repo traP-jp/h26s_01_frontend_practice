@@ -3,7 +3,7 @@ import { RouterLink } from 'vue-router';
 
 import type { Group } from '../api/client';
 
-// TODO: defineProps を使って group を受け取る
+const { group } = defineProps<{ group: Group }>()
 </script>
 
 <template>
